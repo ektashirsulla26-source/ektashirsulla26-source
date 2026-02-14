@@ -21,7 +21,7 @@ Strong in EDA, Machine Learning, ANN, and building end-to-end ML projects.
 - Twitter Customer Support Chatbot
 
 ## 📫 Connect With Me
-- LinkedIn: (https://www.linkedin.com/in/ekta-shirsulla/)
-- Email: (add email)
+- LinkedIn: https://www.linkedin.com/in/ekta-shirsulla/
+- Email: (ektashirsulla26@gmail.com)
   
 
